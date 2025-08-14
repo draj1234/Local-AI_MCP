@@ -1,0 +1,1 @@
+curl -X POST "http://localhost:3000/tools/execute?tool_name=calculator" -H "Content-Type: application/json" -d "{\"expression\":\"10+5\"}"

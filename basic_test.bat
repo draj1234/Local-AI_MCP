@@ -1,0 +1,1 @@
+curl -X POST http://localhost:3000/chat/completions -H "Content-Type: application/json" -d @test_request.json

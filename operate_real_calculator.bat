@@ -1,0 +1,1 @@
+curl -X POST http://localhost:3000/chat/completions -H "Content-Type: application/json" -d "{\"messages\":[{\"role\":\"user\",\"content\":\"Please calculate 15 * 3 using the real calculator\"}]}"
